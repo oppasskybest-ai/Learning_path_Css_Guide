@@ -1,0 +1,66 @@
+html {
+    font-size: 22px;
+}
+ 
+ 
+body {
+    
+    
+  
+}
+
+Main {
+    
+    font-family: monospace;
+}
+ 
+ 
+ button, input, textarea, select,{
+     font:inherit
+ }
+ 
+h1,h2{
+    color: blue;
+}
+
+
+.slct1{
+    color: lightblue;
+    font-family: monospace;
+}
+
+ 
+ 
+ 
+.slct2{
+    color: gray;
+   
+}
+
+
+
+ 
+ 
+ .highlight1{
+     text-transform: uppercase;
+     background-color: yellow;
+ }
+
+
+.highlight3{
+     text-transform: uppercase;
+     background-color: purple;
+    
+ }
+ 
+
+.slct3
+ {
+ color: greenyellow;
+ font-style: italic;
+ border: 2px solid green;
+}
+
+
+
+    

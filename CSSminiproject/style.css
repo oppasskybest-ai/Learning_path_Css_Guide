@@ -1,0 +1,182 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto&display=swap"); 
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0.5rem;
+    font-family: "Roboto" sans-serif;
+    text-align: center;
+}
+
+nav{
+   
+    border: 2px solid #333333;
+    border-radius: 2rem;
+    margin: 0 auto 1rem;
+    max-width: 600px;
+    font-size: 3rem;
+    line-height: 7rem;
+}
+
+h2{
+    padding: 1rem;
+    background: gold;
+    border-radius: 2rem 2rem 0 0;
+}
+
+ ul {
+    list-style-type: none;
+    
+} 
+
+li a{
+    display: block;
+}
+
+li {
+    border-top: 1px solid #333333;
+}
+
+li a,
+li a:visited{
+    text-decoration: none;
+    color: black;
+}
+
+li a:hover,
+li a:focus{
+    background: #333333;
+    color: whitesmoke;
+    cursor: pointer;
+}
+
+li:last-child a{
+    border-radius: 0 0 2rem 2rem;
+}
+
+
+
+
+
+
+
+/* 
+ Global Reset 
+ 
+* {
+  margin: 0;  removes default margins 
+  padding: 0;  removes default paddings 
+  box-sizing: border-box; ( width/height includes padding & border )
+} */
+
+
+/* 
+Body Styling 
+
+body {
+  margin: 0.5rem;  small margin around page 
+  font-family: "Roboto", sans-serif; set font 
+  text-align: center; center-aligns text 
+}
+ */
+ 
+ 
+ 
+/* Navigation Box */
+
+/* 
+nav {
+  border: 2px solid #333333;  dark gray outline 
+  border-radius: 2rem; rounded corners 
+  margin: 0 auto 1rem; center + bottom space 
+  max-width: 600px; keeps nav from stretching too wide 
+  font-size: 3rem;  large text size 
+  line-height: 7rem; space between lines 
+}
+ */
+
+
+/* Section Title */
+
+/* 
+h2 {
+  padding: 1rem;  inside spacing 
+  background: gold;  gold background 
+  border-radius: 2rem 2rem 0 0;  round top corners only 
+}
+ */
+
+
+
+
+/* List Styling */
+
+
+/* ul {
+  list-style-type: none; removes bullets 
+}
+
+ */
+
+
+/* Links inside list items */
+
+
+/* li a {
+  display: block;  full clickable width 
+}
+
+ */
+
+
+/* Borders between list items */
+
+
+/* 
+li {
+  border-top: 1px solid #333333; divider lines 
+}
+ */
+ 
+
+
+
+
+/* Default link styling */
+
+/* 
+li a,
+li a:visited {
+  text-decoration: none; no underline 
+  color: black;  link stays black 
+}
+ */
+
+
+
+/* Hover & Focus Effects */
+
+
+/* 
+li a:hover,
+li a:focus {
+  background: #333333;  dark gray background 
+  color: whitesmoke;  light text 
+  cursor: pointer;  pointer on hover 
+}
+ */
+
+
+
+/* Last item rounded bottom corners */
+
+
+/* 
+li:last-child a {
+  border-radius: 0 0 2rem 2rem;  bottom corners only 
+}
+ */

@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans&family=Roboto&display=swap');
+
+body {
+    padding: 10%;
+    font-size: 2rem;
+    font-family: 'Roboto' sans-serif;
+}
+
+
+
+
+/* Normal link */
+a {
+  color: blue;
+  text-decoration: none; /* removes underline */
+}
+
+/* Hover state */
+a:hover {
+  color: red;
+  background-color: yellow; /* highlight effect */
+}
+
+/* Active state (when clicked) */
+a:active {
+  color: white;
+  background-color: green;
+}
+
+/* Visited link */
+a:visited {
+  color: purple;
+}

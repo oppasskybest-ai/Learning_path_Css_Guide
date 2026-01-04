@@ -1,0 +1,19 @@
+body{
+    font-size: 22px;
+    font-family: Arial, Helvetica,sans-serif;
+    line-height: 1.5;
+    background: #0C6291;
+    
+    
+   
+    
+}
+
+p{
+    color: #ff73bc;
+}
+
+
+
+h1,h2{
+    color: hsl(20,200%,50%);

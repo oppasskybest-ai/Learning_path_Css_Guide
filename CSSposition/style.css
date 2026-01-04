@@ -1,0 +1,147 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto&display=swap");
+
+/* Reset default spacing for all elements
+   and include padding/border in total size calculations */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page body setup */
+body {
+    font-family: "Roboto", sans-serif; /* clean sans-serif font */
+    font-size: 1.5rem;                 /* larger base text size */
+    min-height: 200vh;                 /* make body taller than viewport so scrolling works */
+}
+
+/* Outer container that holds all position examples */
+.outer-container {
+    border: 3px dashed black;  /* dashed border for visibility */
+    width: 75vw;               /* takes 75% of viewport width */
+    height: 85vh;              /* takes 85% of viewport height */
+    margin: 40px auto;         /* 40px gap top/bottom, centered horizontally */
+    position: relative;        /* reference point for absolute-positioned elements */
+} 
+
+/* Inner container nested inside outer */
+.inner-container {
+    border: 2px solid blue;    /* solid border for clarity */
+    width: 40vw;               /* 40% of viewport width */
+    height: 50vh;              /* 50% of viewport height */
+    margin: 200px auto;        /* pushes it down and centers horizontally */
+}
+
+/* General box styles for all position demos */
+.box {
+    width: 150px;              /* fixed square size */
+    height: 150px;
+    color: #ffffff;            /* white text for contrast */
+    padding: 1rem;             /* spacing inside the box */
+}
+
+/* Absolute: positioned relative to the nearest ancestor 
+   with position: relative (outer-container in this case) */
+.absolute {
+    background: blue;          /* blue background */
+    /* position: static; */    /* default (commented out) */
+    position: absolute;        /* removed from normal flow, positioned absolutely */
+    top: 0;                    /* aligned with parent’s top */
+    left: 0px;                 /* aligned with parent’s left */
+    z-index: 1;                /* placed above other overlapping elements */
+}
+
+/* Relative: moves relative to its normal position */
+.relative {
+    background: red;           /* red background */
+    position: relative;        /* keeps its space in layout but shifts */
+    top: 419px;                /* shifted 419px downward */
+    left: 255.5px;             /* shifted 255.5px right */
+}
+
+/* Fixed: always stays in the same spot relative to viewport */
+.fixed {
+    background: green;         /* green background */
+    position: fixed;           /* removed from normal flow, sticks to viewport */
+    top: 100px;                /* always 100px from top of screen */
+    /* no left/right, so it stays where it’s placed horizontally */
+}
+
+/* Sticky: behaves like relative until scrolling hits threshold,
+   then it sticks in place */
+.sticky {
+    background: gold;          /* gold background */
+    position: sticky;          /* hybrid between relative and fixed */
+    top: 0;                    /* will stick to top edge when scrolling */
+}
+
+
+
+
+
+
+
+
+/* second part style... */
+
+/* Enable smooth scrolling effect when clicking anchor links */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Each section will take up the full viewport height */
+section {
+    height: 100vh;
+}
+
+/* Background colors for different sections */
+.blue {
+   background-color: blue;   /* Blue background */
+}
+
+.red {
+    background-color: red;   /* Red background */
+}
+
+.green {
+    background-color: green; /* Green background */
+}
+
+/* Shared styles for header and footer */
+header, footer {
+    color: white;            /* White text */
+    text-align: center;      /* Center align text */
+    height: 100px;           /* Fixed height */
+}
+
+/* Sticky header: stays at top when scrolling */
+header {
+    position: sticky;        /* Sticks in place when top is reached */
+    top: 0;                  /* Stays pinned at the very top */
+    font-size: 5rem;         /* Large font size for header text */
+}
+
+/* Sticky footer: stays at bottom when scrolling */
+footer {
+    background-color: gray;  /* Gray background */
+    position: sticky;        /* Sticks in place when bottom is reached */
+    bottom: 0;               /* Stays pinned at the very bottom */
+    font-size: 3rem;         /* Slightly smaller text than header */
+}
+
+/* Change visited links to white so they remain visible */
+a:visited {
+    color: white;
+}
+
+/* Floating social media button/box */
+.social {
+    background-color: royalblue; /* Blue background for social box */
+    color: #ffffff;              /* White text inside */
+    font-size: inherit;          /* Inherit text size from parent */
+    padding: 1rem;               /* Inner spacing */
+    position: fixed;             /* Always stays in same place */
+    top: 30%;                    /* Vertically placed at 30% from top */
+    left: 0;                     /* Pinned to the left edge */
+    z-index: 1;                  /* Keeps it above other elements */
+}

@@ -1,0 +1,117 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans&family=Roboto&display=swap');
+
+/* Typography is the way that text is arranged and presented */ 
+
+
+
+body{
+    padding: 10%;
+    font-size: 2rem;
+  font-family: 'Roboto',sans-serif;
+}
+
+
+ 
+/* p{
+    line-height: 1.5;
+    word-spacing: 0.5em;
+} */
+ 
+
+ /* p{
+    text-indent: 6em; 
+    } */
+    
+    
+   /*  ∆ that would give the first sentence on the paragraph some space from margin line. like writing a letter  */
+
+
+
+ /* input, button{
+    font: inherit;
+} 
+ */
+
+ /* p {
+    text-decoration: underline;
+}  */
+
+/* 
+p {
+    text-decoration: overline;
+}
+ */
+
+
+
+/* p {
+    text-decoration: line-through;
+
+}
+ */
+
+/* p {
+    text-decoration: none;
+}
+ */
+
+
+
+
+    
+/* p {
+    text-transform: capitalize;
+}  */
+
+
+
+
+/* p {
+    text-transform:lowercase;
+} */
+
+
+
+/* p {
+    text-transform: uppercase;
+} */
+
+
+
+
+/* p{
+    text-align: left; ∆this is same as the default all text do have 
+} */
+ 
+    
+/*   p{
+      text-align: justify;
+  }
+   */
+   
+ /*  p{
+    text-align: right;
+    } */
+    
+    
+  /*   p{
+    line-height: 1.5;
+    letter-spacing: 0.1em;
+} */
+    
+/*   {font-weight: ;}
+  this can also be text formating .. ranging from 100 to 900 100 being the smallest and 900 being the bolder.. 
+  also you can use bolder, lighter, and more when it comes to font weight  */
+  
+  /* font - style  ok CSS is more of like chosing from italic oblique normal and more...
+  define as
+  {font-style: oblique italic normal ;}
+   */
+   
+   /* 
+  font-family is more like a choosing the way the write-up would look like...
+  and it's define with these examples 
+  {font-family: calibri Tahoma courier new and more;} */
+  
+  

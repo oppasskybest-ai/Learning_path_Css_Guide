@@ -1,0 +1,68 @@
+/* Import Roboto from Google Fonts (fixed URL: use "fonts.googleapis.com").
+   This must be placed before any rules that use the font. */
+@import url("https://fonts.googleapis.com/css2?family=Roboto&display=swap");
+
+/* Base page styles
+   - Sets the document's default font-family to Roboto with a fallback to sans-serif.
+   - Sets a comfortable base font-size (1.5rem = 1.5 × root font-size). */
+body {
+    font-family: "Roboto", sans-serif; /* primary font and fallback */
+    font-size: 1.5rem;                 /* base text size for the page */
+}
+
+/* .colums (note: name kept as provided)
+   - Creates a multi-column layout: 4 columns with an ideal column width of 250px.
+   - column-rule draws a vertical separator between columns.
+   - column-gap sets the space between columns.
+   - padding gives inner spacing around the multi-column container. */
+.colums {
+    /* shorthand: 'columns: <count> <width>' requests 4 columns with ~250px each. */
+    columns: 4 250px;                  /* number of columns and suggested width */
+    /* visual divider between columns */
+    column-rule: 3px solid #333333;    /* line width, style and color between columns */
+    column-gap: 3rem;                  /* spacing between adjacent columns */
+    padding: 1rem;                     /* inner spacing around content */
+}
+
+/* Paragraphs inside .colums
+   - Removes default top margin so the first element sits flush against the column top. */
+.colums p {
+    margin-top: 0;                     /* avoid extra top gap inside columns */
+}
+
+/* Headings inside .colums
+   - Remove top margin for compact column flow.
+   - Give a dark background and light text for contrast.
+   - break-inside: avoid prevents headings from splitting between columns. */
+.colums h2 {
+    margin-top: 0;                     /* keep headings aligned with top of a column block */
+    background-color: #333333;         /* dark background for heading blocks */
+    color: white;                      /* readable text on dark background */
+    break-inside: avoid;               /* avoid breaking the element across columns */
+    -webkit-column-break-inside: avoid;/* vendor-prefixed fallback for WebKit browsers */
+}
+
+/* .quote inside .colums
+   - Styled as a large, centered quote that spans all columns.
+   - column-span: all forces the element to take the full container width, across columns. */
+.colums .quote {
+    margin-top: 2rem;                  /* spacing above the quote */
+    font-size: 3rem;                   /* large, prominent quote size */
+    text-align: center;                /* center the quote text */
+    color: #333333;                    /* dark grey text color */
+    column-span: all;                  /* stretch this element across all columns */
+    /* note: column-span has limited support — modern browsers support it, but test if needed */
+}
+
+/* Utility class: prevent line breaks inside an element
+   - Useful for keeping short phrases, dates, or names on a single line. */
+.nowrap {
+    white-space: nowrap;               /* prevents text wrapping and keeps content on one line */
+}
+
+/* Optional accessibility / robustness notes (not CSS rules):
+   - If you need better cross-browser support for column fragmentation, also consider:
+       - -webkit-column-break-inside: avoid;
+       - page-break-inside: avoid; (for print)
+   - Test column-span behavior in the browsers you support — older browsers may ignore it.
+   - If the number-of-columns should be responsive, use media queries and adjust 'columns' or 'column-width'. */

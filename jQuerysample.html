@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>jQuery Example</title>
+  <!-- Include jQuery -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+  <h2>Welcome to My Page</h2>
+  <p id="message">This text can be hidden or shown using jQuery!</p>
+
+  <button id="toggleBtn">Hide Text</button>
+
+  <script>
+    // jQuery code
+    $(document).ready(function() {
+      $("#toggleBtn").click(function() {
+        $("#message").toggle(); // Hide or show the text
+        // Change button text too
+        if ($("#message").is(":visible")) {
+          $("#toggleBtn").text("Hide Text");
+        } else {
+          $("#toggleBtn").text("Show Text");
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>

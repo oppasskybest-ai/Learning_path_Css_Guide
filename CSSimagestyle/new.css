@@ -1,0 +1,119 @@
+@import url("https://fonts.googlepis.com/css2?family=Nunito&display=swap");
+
+
+    /* begin reset  */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+img {
+    display: block;
+}
+
+
+    /* End reset */
+    
+    .nowrap{
+        white-space: nowrap;
+    }
+    
+    /* Ultility classes */
+    
+    
+    /* End utility  classes*/
+    
+    
+    
+body {
+    font-family: "Nunito", sans-serif;
+    min-height: 100vh;
+    background-color: aliceblue;
+     background-image: url("../image/use6.jpg"), linear-gradient(to top,papayawhip,yellowgreen,palevioletred);
+    background-repeat: no-repeat;
+    background-position: center bottom;
+    background-size:cover;
+    
+}
+
+
+.container{
+    background-color: rgb(251,215,100);
+    
+    background-image: url("../image/use2.jpg");
+    background-repeat: repeat;
+    background-position: center bottom;
+    background-size: cover;
+    
+} 
+
+
+.hero {
+    border-bottom: 2px solid black;
+    padding: 20px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap:30px;
+    background-color: rgba(20,97,200,0.3);
+    padding: 0.25rem;
+    
+    
+}
+
+.profile-pic-figure {
+    width: 35%;
+   
+}
+
+.h1 {
+    font-size: 500%;
+    color: indigo;
+    text-shadow: 2px 2px 5px #ff0000;
+   /*  
+    border-radius: 20px; */
+}
+
+
+.offscreen {
+    position: absolute;
+    left: -10000px;
+}
+
+.profile-pic-figure img {
+    width: 100%;
+    height: auto;
+    min-height: 100px;
+    border: 5px double gray;
+    border-radius: 50%;
+    
+}
+
+
+.example {
+    margin: 1rem;
+    padding-left: 20px;
+    border: 1px solid blue;
+}
+
+.example img {
+    width: 50%;
+    /* height: 50% */;
+    height: auto;
+}
+
+
+.clip{
+    font-weight: 800;
+    font-size: 18rem;
+    text-align: center;
+    background-image: url('../image/use5.jpg');
+    background-position: center bottom;
+    background-size: 100%;
+    text-transform: uppercase;
+    -webkit-background-clip:text;
+    color: hsla(0,0%,0%,0.2);
+}

@@ -1,0 +1,49 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto&display=swap");
+
+/* Reset all elements to remove default browser spacing and make box-sizing predictable */
+*{
+    margin: 0;                 /* Removes default outer spacing */
+    padding: 0;                /* Removes default inner spacing */
+    box-sizing: border-box;    /* Includes padding & border in total width/height */
+}
+
+body {
+    font-family: "Roboto", sans-serif; /* Sets main font to Roboto, fallback to sans-serif */
+    min-height: 100vh;                 /* Makes sure body is at least full viewport height */
+    padding: 20px;                     /* Adds space inside the body content */
+}
+
+.container{
+   max-width: 800px;               /* Restricts container to maximum 800px wide */
+   min-height: 400px;              /* Ensures container has a minimum height of 400px */
+   margin-inline: auto;            /* Horizontally centers the container */
+   border: 1px solid black;        /* Adds a thin black border */
+   display: flex;                  /* Enables flexbox layout */
+   gap: 1rem;                      /* Adds spacing between flex children */
+   justify-content: center;        /* Centers boxes horizontally inside the container */
+   align-items: center;            /* Centers boxes vertically inside the container */
+   /* flex-direction: row;          Default direction: horizontal row */
+   /* flex-wrap: wrap;              Allows boxes to wrap to next line if needed */
+   flex-flow: row wrap;            /* Shorthand: row + wrap combined */
+   align-content: space-evenly;    /* Distributes multiple rows evenly along container’s height */
+}
+
+.box{
+    /* min-width: 100px; */         /* Optional: prevents shrinking below 100px if enabled */
+    height: 100px;                 /* Fixed height for each box */
+    background-color: black;       /* Black background color */
+    color: white;                  /* White text */
+    font-size: 2rem;               /* Larger font size (2× root size) */
+    padding: 0.5rem;               /* Inner spacing around text */
+    display: flex;                 /* Makes each box a flex container too */
+    justify-content: center;       /* Centers text horizontally inside the box */
+    align-items: center;           /* Centers text vertically inside the box */
+    flex: 1 1 150px;               /* Flexible sizing: grow=1, shrink=1, base width=150px */
+}
+
+.box:nth-child(2){
+    flex: 2 2 150px;               /* Grows & shrinks twice as much as other boxes */
+    color: grey;                  /* Text color changes to green */
+    order: 1;                      /* Moves this box forward in the visual order */
+    background-color: yellowgreen;
+}

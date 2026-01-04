@@ -1,0 +1,38 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto&display=swap"); 
+
+
+
+body {
+    margin: 1.5rem; /* Adds space around the whole page content */
+    font-family: "Roboto" sans-serif; /* Sets the text style to Roboto, fallback is sans-serif */
+}
+ 
+.block {
+    width: 30vw; /* Sets block width to 30% of the viewport width */
+    height: 30vw; /* Sets block height to 30% of the viewport width */
+    background-color: black; /* Sets background color to black */
+    color: white; /* Sets text color to white */
+    padding: 1rem; /* Adds inner spacing inside the block */
+}
+
+.left {
+    float: left; /* Moves the element to the left side of its container */
+    margin-right: 1rem; /* Adds space on the right side of the element */
+}
+
+.right {
+    float: right; /* Moves the element to the right side of its container */
+    margin-left: 1rem; /* Adds space on the left side of the element */
+}
+
+.clear {
+    clear: both; /* Prevents elements from floating next to floated elements */
+}
+
+section {
+    background-color: bisque; /* Sets background color of the section */
+    border: 1px solid black; /* Adds a black border around the section */
+    padding: 1rem; /* Adds inner spacing inside the section */
+    /* overflow: auto;  Forces the container to expand around floated children (alternative method) */
+    display: flow-root; /* Modern way to make container wrap around floated elements */
+}

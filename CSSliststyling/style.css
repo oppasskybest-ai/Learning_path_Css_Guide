@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto&display=swap');
+
+
+body {
+    padding: 5% 10%;
+    font-size: 2rem;
+    font-family: 'Roboto' sans-serif;
+}
+
+/* ol{
+    list-style-type: lower-alpha;
+} */
+
+/* ol{
+    list-style-type: georgian;
+} */
+
+/* ol{
+    list-style-type: circle;
+} */
+
+/* ol{
+    list-style-type: disc;
+} */
+
+/* ol{
+    list-style-type: decimal-leading-zero;
+} */
+
+/* ol{
+    list-style-type: armenian;
+} */
+
+ol{
+    list-style-type: none;
+    padding: 0;
+}
+
+
+/* you can style the order list by making the number count or roman figure count from a higher number..
+by going to the HTML code of <ol> and add the starting number.. eg <ol start="3"> and you can make it a reverse  option by <ol start="4" reversed> */
+
+/* you can set it to none whereby the count disappeared.. but you will get a space in front... you can pad it to align back on the same side with the H2 heading 
+making the padding 0 */
+
+
+
+/* This below is for unordered list 
+secondly....
+this applied to the both of them...
+if you set the text position(text alignment) probably to center.. the bullet or point or whatever uses for it won't moved to center..
+you will have to shift it manually with code
+list-style-positon: inside; */
+
+/* ul{
+    list-style-type: square;
+    text-align: center;
+    list-style-position: outside;
+    color: rgb(00,00,255);
+    line-height: 1.6;
+} */
+
+
+/* below we can style a list items with external image will use the last example above.... will special a URL... to locate the image.. not like HTML where' you src out the image..*/
+
+
+
+
+/* ul{
+    list-style-type: square;
+    text-align: center;
+    list-style-position: outside;
+    color: rgb(00,00,255);
+    line-height: 1.6;
+    list-style-image: url('../image/checkbox.png');
+}  */
+
+/* worked.. but pics looks too big...
+ will pend for now ..  */
+ 
+ 
+ 
+ /* There is a shorthand for the three options.. here below .. 👇👇👇👇👇👇 
+ 👇👇👇👇👇 */
+ 
+  ul{
+    list-style-type: square;
+    text-align: center;
+    list-style-position: inside;
+    color: rgb(00,00,255);
+    line-height: 1.6;
+    /* list-style-image: url("../image/checkbox.png"); */
+    /* list-style-image: square url("../image/checkbox.png") inside; */
+}
+
+/* sometimes we can override some things using the child element.. or li in ordered or unordered list... MORE EVER YOU CAN SET IT TO ODD OR EVEN
+ul li:nth-child(even) {   }
+👇👇👇👇👇
+ */
+
+
+ul li:nth-child(3) {
+    color: red;
+}
+
+ol li:nth-child(1) {
+    color: #ff2c98;
+}
+
+
+/* we also have a sudo element called 
+MARKER which start with ::marker and all sudo element should start with double::😂👇👇👇👇👇👇
+ */
+ 
+ 
+ ul ::marker {
+     color: #ff0000;
+     font- family: fantasy;
+     font-size: 1em;
+     content: "only $5 >>    ";
+ }
+ 

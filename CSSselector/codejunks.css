@@ -1,0 +1,47 @@
+/* I D Selectors, but most like not to be used in css because validator will validate errors 
+#first */
+
+
+/* 
+}
+
+#second{
+    font-style: italic;
+} */
+
+
+
+
+/* This below is a universal selector it select everything in the page  
+
+
+
+*{
+    font-family: monospace;
+}
+ */
+ 
+ 
+ /* *{
+    border: 3px solid yellow;
+} */
+
+
+/* .highlight3{
+    text-transform: uppercase;
+     background-color: powderblue;
+} */
+
+
+ /* .slct1{
+     color: yellowgreen;
+ } */
+ 
+ .slct3{
+    color: indigo;
+    font-style: italic;
+    }
+    
+    
+     /* color: darkcyan; */
+    
